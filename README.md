@@ -4,6 +4,9 @@
 > 💻 **Software Engineer | SQA | Frontend | Network & Security**  
 > Passionate about building resilient distributed web architectures, test-driven applications, and network security pipelines.
 
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/khademul-hoque-a71a9a318/)
+[![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=flat&logo=github&logoColor=white)](https://github.com/khademulhoquedipta)
+
 ---
 
 ### 🚀 About Me
@@ -96,5 +99,5 @@
 ### 📬 Connect With Me
 
 - **GitHub:** [@khademulhoquedipta](https://github.com/khademulhoquedipta)
-- **LinkedIn:** [Add your LinkedIn profile link here]
+- **LinkedIn:** [Khademul Hoque](https://www.linkedin.com/in/khademul-hoque-a71a9a318/)
 - **Email:** [Add your preferred contact email here]
