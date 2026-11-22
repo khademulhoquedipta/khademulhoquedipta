@@ -11,7 +11,7 @@
 - 🛠️ Specializing in **TypeScript, React 19, Node.js/Express, Prisma ORM, and PostgreSQL/SQLite**.
 - ⚡ Experienced in architecting **real-time WebSocket systems**, transactional scheduling engines, and machine learning pipelines.
 - 💡 Strong foundation in Data Structures, Algorithms, Object-Oriented Design, and Database Internals.
-- 🎯 Actively seeking **Software Engineer / Full-Stack Developer** opportunities.
+- 🎯 Actively seeking Software Engineer,SQA Engineer, Network and Security opportunities.
 
 ---
 
@@ -26,15 +26,14 @@
 
 **Frontend:**  
 ![React](https://img.shields.io/badge/-React_19-61DAFB?style=flat&logo=react&logoColor=black)
-![Tailwind CSS](https://img.shields.io/badge/-Tailwind_CSS_v4-38B2AC?style=flat&logo=tailwind-css&logoColor=white)
-![Zustand](https://img.shields.io/badge/-Zustand-764ABC?style=flat&logo=redux&logoColor=white)
+
 ![HTML5](https://img.shields.io/badge/-HTML5-E34F26?style=flat&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/-CSS3-1572B6?style=flat&logo=css3&logoColor=white)
 
 **Backend & Real-Time:**  
 ![Node.js](https://img.shields.io/badge/-Node.js-339933?style=flat&logo=node.js&logoColor=white)
 ![Express](https://img.shields.io/badge/-Express.js-000000?style=flat&logo=express&logoColor=white)
-![Socket.io](https://img.shields.io/badge/-Socket.io-010101?style=flat&logo=socket.io&logoColor=white)
+
 ![JWT](https://img.shields.io/badge/-JWT-000000?style=flat&logo=json-web-tokens&logoColor=white)
 
 **Databases & ORMs:**  
@@ -45,7 +44,7 @@
 **Tools & Practices:**  
 ![Git](https://img.shields.io/badge/-Git-F05032?style=flat&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/-GitHub-181717?style=flat&logo=github&logoColor=white)
-![Vite](https://img.shields.io/badge/-Vite-646CFF?style=flat&logo=vite&logoColor=white)
+
 ![Postman](https://img.shields.io/badge/-Postman-FF6C37?style=flat&logo=postman&logoColor=white)
 
 ---
