@@ -18,6 +18,7 @@ Currently looking for entry-level roles in **Software Engineering**, **SQA / Tes
 
 ### Web & Data
 
+- **[AlumniConnect-Main-2](https://github.com/khademulhoquedipta/AlumniConnect-Main-2)** — Full-stack alumni mentorship and career portal (React 19, TypeScript, Express, Prisma ORM, Socket.io) with transactional session booking and JWT auth.
 - **[food-delivery-web-app](https://github.com/khademulhoquedipta/food-delivery-web-app)** — Full-stack food ordering app (React 19, TypeScript, Express, Firestore/in-memory mode, WebSockets) with server-side checkout calculations and Vitest/Supertest tests.
 - **[DhakaFoodDeals](https://github.com/khademulhoquedipta/DhakaFoodDeals)** — Node.js/Express comparison tool for delivery fees, deals, and promo codes across foodpanda, Pathao Food, and Foodi in Dhaka.
 - **[stock-price-analyzer](https://github.com/khademulhoquedipta/stock-price-analyzer)** — Streamlit dashboard fetching historical price data via yfinance with Plotly charts and ARIMA/linear-regression 30-day forecasts.
